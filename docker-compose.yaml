@@ -1,5 +1,3 @@
-version: '3.8'
-
 services:
   # test
   test-8.1:
